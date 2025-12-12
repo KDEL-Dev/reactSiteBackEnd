@@ -1,0 +1,19 @@
+extends layout 
+
+block layout-content 
+    h1.center Manage Navigation links 
+    a.center(href="/admin/menu/add") + Add new link
+    table 
+        thead 
+            tr 
+                th Links 
+                th Operations 
+            tbody 
+                each link in menu 
+                    tr  
+                        td #{link.name} (#{link.path})
+                        td.tableButton 
+                            form(method="get", action="/admin/menu/delete")
+                                input(type="hidden", name="linkId", value=link._id)
+                                button.delete(type="submit") Delete
+                        

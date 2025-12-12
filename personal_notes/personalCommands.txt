@@ -1,0 +1,5 @@
+npm run dev 
+-is to active nodemon
+
+otherwise can just use: 
+npm node.js

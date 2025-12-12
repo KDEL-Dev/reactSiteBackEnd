@@ -1,0 +1,22 @@
+//- Extends grabs the layout from templates/layout. I believe its the entire file.
+extends layout
+
+//- block-lets us change the content thats within layout-content.
+block layout-content 
+    div.center
+        h1#indexTitle Moonlit Crochet Admin Page
+    div.homeContainer 
+        div.homeSquare
+            a(href="/admin/menu") 
+                img#navImg(src="/img/659999.png", alt="navigation icon") 
+                p Manage Navigation 
+        div.homeSquare
+            a(href="/admin/product") 
+                img#productImg(src="/img/34561.png", alt="product icon") 
+                p Manage Products
+        div.homeSquare 
+            a(href="/admin/service") 
+                img#serviceImg(src="/img/8176831.png", alt="services icon")
+                p Manage Services 
+
+

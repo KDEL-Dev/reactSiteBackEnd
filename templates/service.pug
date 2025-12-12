@@ -1,0 +1,41 @@
+extends layout 
+
+block layout-content 
+    div.contentContainer
+        div.contentHeader
+            h1.center Service Page 
+            p.purpleText Manage Service information below
+            h2 Add new Service Below
+            div 
+                form(method="post", action="/admin/service/add/submit")
+                    div.addInputCont
+                        div
+                            label(for="serviceName") Service Name:
+                            input(type="text", id="serviceName" name="serviceName")
+                        div 
+                            label(for="productPrice") Price:
+                            input(type="text", id="servicePrice" name="servicePrice")    
+                        div 
+                            button(type="submit") Add Service
+        div.serviceDisplay                     
+            table 
+                thead 
+                    tr 
+                        th Name 
+                            th price
+                                th Edit 
+                                    th Delete
+                    tbody 
+                        each service in services 
+                            tr  
+                                td #{service.serviceName}
+                                td.price #{service.servicePrice}
+                                td.tableButton 
+                                    form(action="/admin/service/edit") 
+                                        input(type="hidden", name="serviceId", value=service._id) 
+                                        button.edit(type="submit") Edit
+                                td.tableButton 
+                                    form(method="get", action="/admin/service/delete")
+                                        input(type="hidden", name="serviceId", value=service._id)
+                                        button.delete(type="submit") Delete
+                                    

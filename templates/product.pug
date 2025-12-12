@@ -1,0 +1,48 @@
+extends layout 
+
+block layout-content 
+    div.contentContainer
+        div.contentHeader
+            h1.center Product Page 
+            p.purpleText Manage inventory information below
+            h2 Add new product Below
+            div 
+                form(method="post", action="/admin/product/add/submit")
+                    div.addInputCont
+                        div
+                            label(for="productName") Product Name:
+                            input(type="text", id="productName" name="productName")
+                        div 
+                            label(for="productPrice") Price:
+                            input(type="text", id="productPrice" name="productPrice")
+                        div 
+                            label(for="productDesc") Description:
+                            input(type="text", id="productDesc" name="productDesc")    
+                        //- Attempting to add pictures
+                        //- div 
+                        //-     label(for="productImg") Image:
+                        //-     input(type="file", id="productImg", name="productImg")
+                        div 
+                            button(type="submit") Add Product
+        div.productDisplay    
+            each product in products 
+                div.card
+                    div.cardImg
+                    div.cardInfo
+                        div.cardInfoColTop
+                            div.cardInfoCol 
+                                h3 Product:
+                                p #{product.productName}
+                            div.cardInfoCol 
+                                h3 Price:
+                                p #{product.productPrice}
+                        div.cardInfoCol
+                            h3 Description:
+                            p #{product.productDesc} 
+                    div.cardBtn
+                            form(action="/admin/product/edit") 
+                                input(type="hidden", name="productId", value=product._id) 
+                                button.edit(type="submit") Edit
+                            form(method="get", action="/admin/product/delete")
+                                input(type="hidden", name="productId", value=product._id)
+                                button.delete(type="submit") Delete

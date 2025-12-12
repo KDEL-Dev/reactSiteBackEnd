@@ -1,0 +1,18 @@
+extends layout
+
+block layout-content
+    h1.editTitle Edit Product
+    form(method="post", action="/admin/product/edit/submit", enctype="multipart/form-data")
+        input(type="hidden", name="productId", value=editProduct._id)
+
+        div.inputCol
+            label(for="productName") Product Name:
+            input(type="text", id="productName", name="productName", value=editProduct.productName)
+        div.inputCol
+            label(for="productPrice") Price:
+            input(type="number", id="productPrice", name="productPrice", value=editProduct.productPrice)
+        div.inputCol
+            label(for="productDesc") Description:
+            textarea(id="productDesc", name="productDesc")= editProduct.productDesc
+        div.inputCol
+            button(type="submit") Update Product

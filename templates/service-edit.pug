@@ -1,0 +1,14 @@
+extends layout
+
+block layout-content
+    h1 Edit Service
+    form(method="post", action="/admin/service/edit/submit")
+        input(type="hidden", name="serviceId", value=editService._id)
+
+        div
+            label(for="serviceName") Service Name:
+            input(type="text", id="serviceName", name="serviceName", value=editService.serviceName)
+        div
+            label(for="servicePrice") Price:
+            input(type="number", id="servicePrice", name="servicePrice", value=editService.servicePrice)
+        button(type="submit") Update Service

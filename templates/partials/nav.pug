@@ -1,0 +1,4 @@
+nav(aria-label="Main navigation")
+    ul#navBtn
+        each link in menu
+            li: a(href=link.path) #{link.name}

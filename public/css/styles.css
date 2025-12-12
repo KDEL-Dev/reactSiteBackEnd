@@ -1,0 +1,434 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+#body,html
+{
+    background-image: linear-gradient(to top,rgb(230, 210, 255) , #4e1cb1);
+    /* background-color: #8c52ff; */
+    margin: 0;
+    font-family: Montserrat;
+
+    height: 100%;
+}
+
+.center
+{
+    display: flex;
+    justify-self: center;
+    flex-direction: column;
+}
+
+#logo
+{
+    width: 200px;
+    margin-top: 10px;
+}
+
+#header
+{
+    /* background-color: white; */
+    min-height: 100px;
+    border-right: #8c52ff 1px solid;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+#header a
+{
+    color: #8c52ff;    
+    font-size: 1em;
+    text-decoration: none;
+    
+}
+
+#navBtn {
+    list-style: none;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+
+    gap: 30px;
+}
+
+
+#navBtn a
+{
+    color: white;
+    text-decoration: none;
+    font-size: 1.5em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+#navBtn a:hover
+{
+    color: #ffde59;
+}
+
+/* Right content: fills remaining width and height */
+#main 
+{
+    flex: 1; /* grows to fill remaining horizontal space */
+    display: flex;
+    flex-direction: column;
+
+    height: 100%;
+}
+
+#mainContentRow
+{
+    display: flex;
+    flex-direction: row;
+    min-height: 100vh;
+}
+
+
+#mainContent {
+    flex: 1;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+.contentContainer
+{
+    background-color: white;
+
+    min-height: 800px;
+}
+
+.contentHeader
+{
+    border-bottom: black 1px;
+    padding-left: 10px;
+    border-style: ridge;
+}
+
+
+
+
+.contentCol
+{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 100vh;
+
+}
+.goldText
+{
+    color: #ffde59;
+    font-size: 1.5em;
+    font-weight: bold;
+
+    display: flex;
+    justify-self: center;
+}
+
+.whiteText
+{
+    color: white;
+}
+
+.purpleText
+{
+    color: #8c52ff;
+
+    text-align: center;
+}
+
+.addInputCont
+{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    
+}
+
+.menuText
+{
+    color: white
+}
+
+#footer
+{
+    background-color: white;
+    color: black;
+    min-height: 50px;
+
+    display: flex;
+    align-items: center;
+
+}
+
+#footer p
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0;
+    margin-left: 10px;
+    font-size: 1em;
+}
+
+#indexTitle
+{
+    margin-top: 80px;
+    font-size: 3em;
+}
+
+.homeContainer
+{
+    height: auto;
+    margin-top: 50px;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items:center;
+    flex-wrap: wrap;
+    
+}
+.homeSquare
+{
+    width: 300px;
+    height: 300px;
+
+    border: black 5px solid;
+    margin: 10px;
+    border-radius: 40px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.homeSquare p
+{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 1.2em;
+}
+
+.homeSquare a
+{
+    text-decoration: none;
+}
+
+.homeSquare:hover
+{
+    font-weight: 800;
+    border-color: #8c52ff;
+}
+
+#navImg
+{
+    width: 200px;
+}
+#productImg
+{
+    width: 200px;
+}
+#serviceImg
+{
+    width: 225px;
+    position: relative;
+    top: 25px;
+    left: 20px;
+}
+
+.productDisplay
+{
+    padding-left: 10px;
+    margin-top: 10px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.card
+{
+    width: 300px;
+    height: 450px;
+    border: black 1px solid;
+    background-color: #8c52ff;
+    margin-bottom: 10px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cardImg
+{
+    width: 90%;
+    min-height: 50%;
+    border: black 1px solid;
+    margin-top: 3%;
+    background-color: white;
+
+    justify-items: center;
+}
+
+.cardInfo
+{
+    border: black 1px solid;
+    background-color: white;
+    width: 90%;
+    /* max-height: 15%; */
+    margin: 3%;
+
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.cardInfoColTop
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+
+    border-bottom: 1px black solid;
+}
+
+.cardInfoCol
+{
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.cardInfoCol h3
+{
+    font-size: .9em;
+    text-align: center;
+    margin: 0;
+    margin-bottom: 10px;
+}
+
+.cardInfoCol p
+{
+    text-align: center;
+    margin: 0;
+    margin-bottom: 10px;
+
+}
+
+.cardBtn
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 10px;
+}
+
+.cardBtn form
+{
+    margin: 0;
+    display: flex;
+}
+
+
+.edit
+{
+    background-color: green;
+    color: white;
+    font-size: 1.25em;
+
+    border: solid 1px black;
+}
+
+.edit:hover
+{
+    background-color: rgb(0, 80, 0);
+}
+.delete
+{
+    background-color: red;
+    color: white;
+    font-size: 1.25em;
+    
+    border: solid 1px black;
+}
+
+.delete:hover
+{
+    background-color: rgb(205, 0, 0);
+}
+
+.edit, .delete
+{
+    cursor: pointer;
+    font-size: 1em;
+    width: 125px;
+}
+
+.price
+{
+    font-weight: 800;
+}
+
+.serviceDisplay
+{
+    padding-left: 10px;
+    margin-top: 10px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+table {
+    width: 80%;
+    border-collapse: collapse;
+    margin: 20px auto;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid black; 
+    padding: 5px;
+    text-align: center;
+}
+
+th {
+    background-color: #8c52ff; 
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #c8e1f0;
+}
+
+.tableButton
+{
+    width: 80px;
+}
+
+.editTitle
+{
+    margin-left: 20px;
+}
+
+.inputCol
+{
+    display: flex;
+    flex-direction: column;
+
+    max-width: 300px;
+    margin-left: 20px;
+}
+
+.inputCol button
+{
+    width: 150px;
+    margin-top: 10px;
+}

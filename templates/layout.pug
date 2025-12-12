@@ -1,0 +1,22 @@
+doctype html 
+html(lang="en" id="html")
+    head 
+        meta(charset="utf-8")
+        link(rel="stylesheet", href="/css/styles.css")
+        title #{title} | Moonlit Crochet
+    body#body 
+        div#mainContentRow
+            //- Left Navigation
+            div#contentCol
+                    header#header 
+                        a(href="/")
+                            img#logo(src="/img/Pink_Yellow_Star_Y2k_Style_Streetwear_Logo_Mugs_Stickers_Circle_3.png", alt="site logo")
+                            //- h2(#site-name)
+                    include partials/nav.pug
+            //- Right Content Area
+            main#main
+                div.contentCol
+                    div#mainContent
+                        block layout-content
+                    footer#footer 
+                        p &copy; Copyright Kadelle Liburd, HTTP5222, 2025.

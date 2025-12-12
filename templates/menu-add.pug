@@ -1,0 +1,17 @@
+extends layout 
+ 
+block layout-content 
+    h1 Add menu link
+    form(method="post", action="/admin/menu/add/submit")
+        div 
+            label.whiteText(for="wgt") Weight: 
+            input(type="number", id="wgt", name="weight")
+        div 
+            label.whiteText(for="href") Link URI:
+            input(type="text", id="href", name="path",
+            placeholder="e.g. /about")
+        div 
+            label.whiteText(for="link-name") Link Text: 
+            input(type="text", id="link-name", name="name",
+            placeholder="e.g. About")
+        button(type="submit") Add link
